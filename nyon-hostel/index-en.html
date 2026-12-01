@@ -245,6 +245,12 @@ p{margin:.6em 0;max-width:62ch}
 .measures p{font-size:14px;color:var(--mute);margin:0}
 .labelrow{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-top:30px}
 .labelrow img{height:90px;width:auto}
+.eco-s{padding:clamp(70px,9vw,120px) 0}.eco-s h2{color:#111}
+.ty{position:relative;margin-top:40px;border:1px solid var(--line);min-height:520px;background:var(--soft)}
+.ty iframe{position:relative;width:100%;height:560px;border:0;display:block;background:transparent}
+.ty-ph{position:absolute;inset:0;display:grid;place-items:center;margin:0;max-width:none;color:var(--mute);font-weight:600}
+.ty-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.ty-links .btn.white{border:1.5px solid #111}
 /* faq */
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;font-weight:700;font-size:clamp(16px,1.4vw,19px);padding:20px 0;min-height:44px}
@@ -418,56 +424,38 @@ footer>.wrap>.s{font-size:clamp(44px,6vw,84px);display:block;margin:0 0 40px;tra
   </section>
 
 
-  <section class="eco" id="eco">
-    <div class="wrap">
-      <div class="eco-head reveal">
-        <div><span class="s">eco-friendly, for real</span><h2>A hostel<br>that respects<br>Lake Geneva</h2></div>
-        <div class="eco-labels"><img src="img/lab-ibex.webp" alt="ibex fairstay GOLD label"><img src="img/lab-swiss.webp" alt="Swisstainable level III – Leading"></div>
-      </div>
-      <div class="eco-grid">
-        <figure class="reveal"><img src="img/h-bikes.webp" srcset="img/h-bikes-sm.webp 900w, img/h-bikes.webp 2000w" sizes="(max-width:900px) 100vw, 45vw" alt="Shared bikes in front of Nyon Hostel" loading="lazy"><figcaption class="s">Shared bikes right outside the door</figcaption></figure>
-        <div class="eco-stats">
-          <div class="reveal"><b>GOLD</b><span>Label <strong>ibex fairstay</strong> awarded in March 2026: management, ecology, regional roots, social and finance assessed.</span></div>
-          <div class="reveal"><b>III</b><span><strong>Swisstainable “Leading”</strong>, the highest level of Switzerland's national tourism sustainability programme.</span></div>
-          <div class="reveal"><b>11 000</b><span><strong>solar kWh</strong> produced on our roof every year; hot water mostly solar.</span></div>
-          <div class="reveal"><b>0 CHF</b><span><strong>Free public transport</strong> with the carte Explore: leave the car at home.</span></div>
-          <div class="reveal"><b>2026</b><span><strong>Goodbye gas</strong> : connection to Nyon's district heating by the end of 2026.</span></div>
-          <div class="reveal"><b>Zero</b><span><strong>plastic keys</strong> : wooden keys, LEDs, motion sensors and a “free food” system against waste.</span></div>
-        </div>
-      </div>
-      <p class="c" style="margin-top:50px"><a class="btn dark" href="#durable">Our sustainability approach</a></p>
+  <section class="band reviews" id="reviews" style="padding-top:0"><div class="wrap">
+    <div class="split reveal">
+      <h2>They say it<br>better than we do</h2>
+      <div class="side"><span class="s" style="font-size:clamp(32px,3.4vw,46px);display:inline-block;transform:rotate(-5deg)">verified reviews</span><p>What travellers remember from their stay, analysed by TrustYou from reviews published on booking platforms.</p></div>
     </div>
-    <div class="circ c-eco" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c4" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text font-family="Bebas Neue,Impact" font-size="30" fill="currentColor"><textPath href="#c4" textLength="486">TRAVEL LIGHT • TRAVEL LIGHT • TRAVEL LIGHT •</textPath></text></svg><span class="arr"></span></div>
+    <div class="ty"><p class="ty-ph">Loading TrustYou reviews… If nothing appears, see our reviews via the links below.</p><iframe title="Nyon Hostel guest reviews (TrustYou)" loading="lazy" src="https://api.trustyou.com/hotels/c9338901-a0b1-41f6-9b0a-c93412472f4a/tops_flops.html?key=d5102e2a-db1d-4ce5-a37d-3f10db89ad57&amp;lang=en&amp;iframe_resizer=true"></iframe></div>
+    <div class="ty-links"><a class="btn" href="https://www.tripadvisor.co.uk/Hotel_Review-g198830-d11236097-Reviews-Nyon_Hostel-Nyon_Nyon_District_Canton_of_Vaud.html" target="_blank" rel="noopener">Tripadvisor reviews</a><a class="btn white" href="https://www.booking.com/hotel/ch/nyon-hostel-nyon.en-gb.html#tab-reviews" target="_blank" rel="noopener">Booking.com reviews</a><a class="btn white" href="https://www.google.com/maps/search/?api=1&amp;query=Nyon+Hostel+Chemin+des+Plantaz+47+Nyon" target="_blank" rel="noopener">Google reviews</a></div>
+  </div></section>
+
+  <section class="eco eco-s" id="eco">
+    <div class="wrap c reveal">
+      <span class="s">eco-friendly, for real</span>
+      <h2>A hostel that respects Lake Geneva</h2>
+      <p style="margin-top:30px"><a class="btn dark" href="#durable">Discover our sustainability approach</a></p>
+    </div>
   </section>
+
+  <section class="band" id="nos-chambres"><div class="wrap">
+    <div class="split reveal">
+      <h2>Our rooms</h2>
+      <div class="side"><span class="s" style="font-size:clamp(32px,3.4vw,46px);display:inline-block;transform:rotate(-5deg)">for everyone!</span><p>From the smart dorm to the family suite: 27 rooms with balcony, sockets by the bed and breakfast included.</p><p style="margin-top:22px"><a class="btn" href="#chambres">All rooms</a></p></div>
+    </div>
+    <div class="railwrap"><div class="arrows"><button aria-label="Previous" data-rail="roomRail" data-dir="-1">←</button><button aria-label="Next" data-rail="roomRail" data-dir="1">→</button></div>
+    <div class="rail" id="roomRail"></div></div>
+  </div></section>
+
   <section class="band"><div class="wrap">
     <div class="split reveal">
       <h2>A hostel<br>for every<br>tribe</h2>
       <div class="side"><p>Solo travellers, groups of friends, families, classes and seminars… Here everyone finds their bed, their corner of the garden and their own <span class="hl o">pace<svg viewBox="0 0 200 60" preserveAspectRatio="none"><path d="M100 4 C 30 2, 2 20, 8 36 C 16 58, 170 60, 194 36 C 204 16, 150 0, 70 8"/></svg></span>.</p></div>
     </div>
     <div class="quad" id="quad"></div>
-  </div></section>
-
-  <section class="band" style="padding-top:0"><div class="wrap collage">
-    <div class="big reveal">
-      <img src="img/h-dorm.webp" srcset="img/h-dorm-sm.webp 900w, img/h-dorm.webp 2000w" sizes="50vw" alt="Nyon Hostel dorm with bunk beds and curtains" loading="lazy">
-      <img class="sm1" src="img/r-double1-sm.webp" alt="Double room with desk and balcony" loading="lazy">
-      <img class="sm2" src="img/h-work2-sm.webp" alt="Desk corner in a room" loading="lazy">
-    </div>
-    <div class="txt reveal">
-      <span class="s">for everyone!</span><h2>Smart<br>nights</h2>
-      <p>For 1, 2, 4 or 6, all <span class="hl u">27 rooms<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2 10 Q 25 2 50 10 T 100 10 T 150 10 T 198 10"/></svg></span> at Nyon Hostel have a balcony, sockets by the bed and breakfast included. From CHF 36 a night.</p>
-      <p style="margin-top:26px"><a class="btn" href="#chambres">Discover</a></p>
-      <img class="wide" src="img/h-breakfast-sm.webp" alt="Nyon Hostel breakfast room" loading="lazy">
-    </div>
-  </div></section>
-
-  <section class="band" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
-    <div class="split reveal">
-      <h2>Breakfast<br>and more</h2>
-      <div class="side"><span class="s" style="font-size:clamp(34px,3.4vw,48px);display:inline-block;transform:rotate(-6deg)">included, of course!</span><p>A buffet served from <b>06:30 to 09:30</b>, a bar open at any time, a garden for drinks and a <span class="hl o">chill-out room<svg viewBox="0 0 200 60" preserveAspectRatio="none"><path d="M100 4 C 30 2, 2 20, 8 36 C 16 58, 170 60, 194 36 C 204 16, 150 0, 70 8"/></svg></span> to put the world to rights.</p><p style="margin-top:22px"><a class="btn" href="#services">Discover</a></p></div>
-    </div>
-    <div class="railwrap"><div class="arrows"><button aria-label="Previous" data-rail="liveRail" data-dir="-1">←</button><button aria-label="Next" data-rail="liveRail" data-dir="1">→</button></div>
-    <div class="rail" id="liveRail"></div></div>
   </div></section>
 
   <section class="fb" data-par>
@@ -740,9 +728,9 @@ const FAR=[['Olympic Museum','Lausanne','The history of the Olympic Games by the
 
 $('#tick').innerHTML=Array(4).fill('<span>A hostel open to everyone who travels with their head in the stars and their feet on the ground –</span>').join('');
 $('#quad').innerHTML=TRIBES.map(([t,i,d,h],k)=>`<a href="${h}" class="reveal" style="transition-delay:${k*.1}s"><figure>${pic(i,t)}</figure><span class="s">${t}</span><small>${d}</small></a>`).join('');
-$('#liveRail').innerHTML=LIVE.map(([t,i,d,h])=>`<a href="${h}"><figure>${pic(i,t)}</figure><span class="s">${t}</span><p>${d}</p></a>`).join('');
 $('#stayRail').innerHTML=STAYS.map(s=>`<a href="#sejours" data-stay="${s.id}"><figure>${pic(s.img,s.n)}</figure><span class="s">${s.n}</span><p>${s.h}</p></a>`).join('');
 $('#evs').innerHTML=EVENTS.map(([d,t,i,p])=>`<article class="ev reveal"><figure>${pic(i,t)}<span class="date">${d}</span></figure><span class="s">${t}</span><p>${p}</p></article>`).join('');
+$('#roomRail').innerHTML=ROOMS.map(r=>`<a href="#chambres" data-room="${r.id}"><figure>${pic(r.img,r.n)}</figure><span class="s">${r.n}</span><p>${r.tag} · <b>from CHF ${r.p}</b> ${r.u}</p></a>`).join('');
 $('#roomRows').innerHTML=ROOMS.map(r=>`<article class="row" id="r-${r.id}"><div><figure>${pic(r.img,r.n)}</figure><div class="thumbs">${r.more.map(m=>`<figure>${pic(m,r.n)}</figure>`).join('')}</div></div><div class="rt"><span class="s">${r.tag}</span><h2>${r.n}</h2><p>${r.d}</p><ul class="spec">${r.spec.map(s=>`<li>${s}</li>`).join('')}<li>${r.bath}</li><li>Breakfast 06:30–09:30</li></ul><div class="pr"><div class="price">CHF ${r.p}<small>${r.u}</small></div><button class="btn" data-book data-r="${r.n}">Book</button></div></div></article>`).join('');
 $('#cmp').innerHTML=ROOMS.map(r=>`<tr><td><b>${r.n}</b></td><td class="n">${r.pax}</td><td>${r.bath}</td><td>${r.spec[0]}</td><td class="n">CHF ${r.p}</td></tr>`).join('');
 $('#stayRows').innerHTML=STAYS.map(s=>`<article class="row" id="s-${s.id}"><figure>${pic(s.img,s.n)}</figure><div class="rt"><span class="s">${s.h}</span><h2>${s.n}</h2><p>${s.d}</p><div class="days">${s.days.map(([a,b])=>`<div class="day"><b>${a}</b><p>${b}</p></div>`).join('')}</div><p style="margin-top:24px"><button class="btn" data-book>Book this stay</button></p></div></article>`).join('');
