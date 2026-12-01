@@ -361,6 +361,22 @@ footer>.wrap>.s{font-size:clamp(44px,6vw,84px);display:block;margin:0 0 40px;tra
 .opts{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px 16px;border-top:1px solid var(--line)}
 .opts button{min-height:42px;padding:0 14px;border:1.5px solid #111;background:#fff;cursor:pointer;font-weight:700;font-size:13px}
 .opts .p{background:var(--g);border-color:var(--g)}
+/* motion — inspiré La Folie Douce : rideau, marquee & rotations liés au scroll, double parallaxe */
+#v-accueil .hero{position:sticky;top:0;z-index:0}
+#v-accueil>:not(.hero){position:relative;z-index:1}
+:where(#v-accueil>:not(.hero)){background:#fff}
+#v-accueil>section,#v-accueil>div{display:flow-root}
+p.c{margin-inline:auto}
+.hero>div,.hero>video{will-change:transform,opacity}
+.ticker div{animation:none;will-change:transform}
+.ticker .ph{display:inline-block;height:clamp(64px,6.5vw,98px);aspect-ratio:3/2;object-fit:cover;vertical-align:middle;margin:0 clamp(18px,3vw,48px) 0 clamp(4px,1vw,14px)}
+.circ svg{animation:none;will-change:transform}
+.quad a,.gal img{will-change:translate}
+.gal img{translate:var(--gx,0) var(--gy,0)}.gal img:nth-child(even){translate:var(--gx,0) calc(var(--gy,0)*-1)}
+.rail figure,.quad figure{position:relative}
+.rail figure::after,.quad figure::after{content:"";position:absolute;inset:0;background:#00000040 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%236AAE39'/%3E%3Cpath d='M30 50h38M54 35l15 15-15 15' fill='none' stroke='%23111' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E") center/clamp(72px,7vw,104px) no-repeat;opacity:0;transition:opacity .3s ease-out}
+a:hover>figure::after{opacity:1}
+@media(hover:none){.rail figure::after,.quad figure::after{display:none}}
 .reveal{opacity:0;transform:translateY(46px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hl path{stroke-dashoffset:0}}
@@ -413,11 +429,11 @@ footer>.wrap>.s{font-size:clamp(44px,6vw,84px);display:block;margin:0 0 40px;tra
     </form>
   </div>
 
-  <section class="band intro c reveal" id="intro">
+  <section class="band intro c" id="intro">
     <div class="circ c-intro" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c1" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text font-family="Bebas Neue,Impact" font-size="34" fill="currentColor"><textPath href="#c1" textLength="486">ENTDECKEN • ENTDECKEN • ENTDECKEN •</textPath></text></svg><span class="arr"></span></div>
-    <div class="wrap"><h2>Willkommen im Nyon Hostel<br>am Genfersee</h2></div>
+    <div class="wrap reveal"><h2>Willkommen im Nyon Hostel<br>am Genfersee</h2></div>
     <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
-    <div class="wrap">
+    <div class="wrap reveal">
       <p>Willkommen in einem Hostel, in dem sich Backpacker, Familien, Schulklassen und Fachleute des internationalen Genf beim gleichen <span class="hl u">Frühstück<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2 12 C 40 4, 80 18, 120 8 S 180 6, 198 12"/></svg></span>treffen. Ein sorgfältig renoviertes Gebäude, ausgezeichnet mit <span class="hl o">ibex fairstay GOLD<svg viewBox="0 0 200 60" preserveAspectRatio="none"><path d="M100 4 C 30 2, 2 20, 8 36 C 16 58, 170 60, 194 36 C 204 16, 150 0, 70 8"/></svg></span>, dazu die <b>carte Explore</b> geschenkt, um La Côte ohne einen Franken für den ÖV zu erkunden.</p>
       <p style="margin-top:34px"><a class="btn" href="#chambres">Das Hostel entdecken</a></p>
     </div>
@@ -726,7 +742,7 @@ const OUTDOOR=[['Zoo La Garenne','Le Vaud','Greifvögel, Wölfe, Luchse, Füchse
 const GENEVA=[['Palais des Nations','Führungen','Erwachsene CHF 15, Studierende CHF 13, 6–18 Jahre CHF 10.','a-onu'],['Rotkreuzmuseum','Genf','Internationales Rotkreuz- und Rothalbmondmuseum.','a-croixrouge'],['CERN','Meyrin','Gratisausstellung im Forschungszentrum für Teilchenphysik.','a-cern'],['Botanischer Garten Genf','Genf','Tropische Gewächshäuser und Pflanzensammlungen aus aller Welt, freier Eintritt.','a-botanique']];
 const FAR=[['Olympisches Museum','Lausanne','Die Geschichte der Olympischen Spiele am See, in Ouchy.','a-olympique'],['Aquatis','Lausanne','Aquarium-Vivarium der Süssgewässer der Welt.','a-aquatis'],['Lavaux','UNESCO-Welterbe','Terrassierte Weinberge zwischen Lausanne und Vevey, zu Fuss zu entdecken.','a-lavaux'],['Chaplin\'s World','Corsier-sur-Vevey','Haus und Welt von Charlie Chaplin.','a-chaplin'],['Schloss Chillon','Veytaux','Die mittelalterliche Burg im See, bei Montreux.','a-chillon'],['Maison Cailler','Broc','Die Schweizer Schokoladenfabrik und ihr Genussrundgang.','a-cailler'],['La Maison du Gruyère','Pringy-Gruyères','Live dabei, wie der Gruyère AOP in einer Schaukäserei entsteht.','a-gruyere'],['Aquaparc','Le Bouveret','Rutschbahnen und Becken am Ende des Genfersees.','a-aquaparc']];
 
-$('#tick').innerHTML=Array(4).fill('<span>Ein Hostel für alle, die mit dem Kopf in den Sternen und den Füssen auf dem Boden reisen –</span>').join('');
+$('#tick').innerHTML=['h-terrace','n-sail','h-terrace','n-sail'].map(i=>'<span>Ein Hostel für alle, die mit dem Kopf in den Sternen und den Füssen auf dem Boden reisen –</span>'+'<img class="ph" src="img/'+i+'-sm.webp" alt="" loading="lazy">').join('');
 $('#quad').innerHTML=TRIBES.map(([t,i,d,h],k)=>`<a href="${h}" class="reveal" style="transition-delay:${k*.1}s"><figure>${pic(i,t)}</figure><span class="s">${t}</span><small>${d}</small></a>`).join('');
 $('#stayRail').innerHTML=STAYS.map(s=>`<a href="#sejours" data-stay="${s.id}"><figure>${pic(s.img,s.n)}</figure><span class="s">${s.n}</span><p>${s.h}</p></a>`).join('');
 $('#evs').innerHTML=EVENTS.map(([d,t,i,p])=>`<article class="ev reveal"><figure>${pic(i,t)}<span class="date">${d}</span></figure><span class="s">${t}</span><p>${p}</p></article>`).join('');
@@ -759,9 +775,18 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-stay],[dat
 addEventListener('hashchange',route);
 
 const top=$('#top');
-function onScroll(){top.classList.toggle('solid',scrollY>innerHeight*.75);
-  for(const b of $$('.view.on [data-par]')){const r=b.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)b.querySelector('img').style.transform=`translateY(${(r.top/innerHeight)*-5}%)`}}
-addEventListener('scroll',onScroll,{passive:true});
+const RM=matchMedia('(prefers-reduced-motion: reduce)');let tk=0;
+function vis(el){const r=el.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight?r:null}
+function motion(){tk=0;const y=scrollY,H=innerHeight;top.classList.toggle('solid',y>H*.75);
+  for(const b of $$('.view.on [data-par]')){const r=vis(b);if(r)b.querySelector('img').style.transform=`translateY(${(r.top/H)*-5}%)`}
+  if(RM.matches||!$('#v-accueil.on'))return;
+  const hero=$('#v-accueil .hero');if(hero&&y<H*1.2){const p=Math.min(1,y/H);hero.firstElementChild.style.scale=1+p*.12;hero.children[1].style.transform=`translateY(${y*.35}px)`;hero.children[1].style.opacity=1-p*1.3}
+  const tick=$('#tick');if(tick&&vis(tick.parentNode)){const w=tick.scrollWidth/2||1;tick.style.transform=`translateX(${-((y*.45)%w)}px)`}
+  for(const c of $$('#v-accueil .circ svg'))if(vis(c))c.style.transform=`rotate(${y*.14}deg)`;
+  for(const q of $$('#v-accueil .quad')){const r=vis(q);if(r&&innerWidth>900){const d=(r.top+r.height/2-H/2)/H;[...q.children].forEach((a,i)=>a.style.translate=`0 ${d*(i%2?-90:60)}px`)}}
+  const g=$('#v-accueil .gal');if(g){const r=vis(g);if(r){const d=(r.top+r.height/2-H/2)/H;g.style.setProperty('--gx',`${d*8}vw`);g.style.setProperty('--gy',`${d*70}px`)}}}
+function onScroll(){if(!tk)tk=requestAnimationFrame(motion)}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.hl').forEach(m=>m.classList.add('in'));io.unobserve(e.target)}}),{threshold:.12});
 function observe(){$$('.view.on .reveal:not(.in), .view.on .hl:not(.in)').forEach(el=>io.observe(el))}
