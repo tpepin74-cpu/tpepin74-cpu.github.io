@@ -253,6 +253,24 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
+      "id": "marche-des-produits-du-terroir-mycorama-cernier",
+      "title": "Marché des produits du terroir – Mycorama, Cernier",
+      "start": "2027-10-23",
+      "end": "2027-10-24",
+      "place": "Mycorama Passage des Cèpes 3 · 2053 Cernier",
+      "region": "Neuchâtel",
+      "url": "https://neuchatel-vins-terroir.ch/evenement/marche-des-produits-du-terroir-mycorama-cernier/",
+      "image": {
+        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/12/NVT-133-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "fit": "cover",
+        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/marche-des-produits-du-terroir-mycorama-cernier/",
+        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
+      },
+      "source": "Neuchâtel Vins et Terroir"
+    },
+    {
       "id": "marche-des-produits-du-terroir-2026",
       "title": "Marché des Produits du Terroir",
       "start": "2027-10-23",
@@ -287,9 +305,27 @@
         "credit": "Visuel publié par Neuchâtel Vins et Terroir"
       },
       "source": "Neuchâtel Vins et Terroir"
+    },
+    {
+      "id": "degustation-publique-de-loeil-de-perdrix",
+      "title": "Dégustation publique de l’Œil-de-Perdrix",
+      "start": "2027-12-16",
+      "end": "2027-12-16",
+      "place": "Jardin Anglais Neuchâtel",
+      "region": "Neuchâtel",
+      "url": "https://neuchatel-vins-terroir.ch/evenement/degustation-publique-de-loeil-de-perdrix/",
+      "image": {
+        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/12/NVT_165ansODP_18062026_WEB-53-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "fit": "cover",
+        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/degustation-publique-de-loeil-de-perdrix/",
+        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
+      },
+      "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-11-30T17:03:29.420Z",
+  "updatedAt": "2026-12-02T00:00:47.312Z",
   "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
