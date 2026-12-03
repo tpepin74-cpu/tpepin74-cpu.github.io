@@ -37,24 +37,6 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
-      "id": "noel-au-chateau",
-      "title": "Noël au Château",
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "place": "Château de Boudry Ruelle du Château 1 | CH-2017 Boudry",
-      "region": "Neuchâtel",
-      "url": "https://neuchatel-vins-terroir.ch/evenement/noel-au-chateau/",
-      "image": {
-        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/11/Noel-au-Chateau-02.12.2026-carree.jpeg",
-        "width": 899,
-        "height": 900,
-        "fit": "contain",
-        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/noel-au-chateau/",
-        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
-      },
-      "source": "Neuchâtel Vins et Terroir"
-    },
-    {
       "id": "caves-ouvertes-domaine-brunner",
       "title": "Caves ouvertes Domaine Brunner",
       "start": "2026-12-03",
@@ -325,7 +307,7 @@
       "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-02T00:00:47.312Z",
+  "updatedAt": "2026-12-03T05:11:43.501Z",
   "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
