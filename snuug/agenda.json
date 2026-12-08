@@ -235,6 +235,24 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
+      "id": "la-vendange-terroir",
+      "title": "La Vendange-Terroir",
+      "start": "2027-10-17",
+      "end": "2027-10-17",
+      "place": "Jeunes Rives Neuchâtel",
+      "region": "Neuchâtel",
+      "url": "https://neuchatel-vins-terroir.ch/evenement/la-vendange-terroir/",
+      "image": {
+        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-17.23.28-1024x768.jpeg",
+        "width": 1024,
+        "height": 768,
+        "fit": "cover",
+        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/la-vendange-terroir/",
+        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
+      },
+      "source": "Neuchâtel Vins et Terroir"
+    },
+    {
       "id": "marche-des-produits-du-terroir-mycorama-cernier",
       "title": "Marché des produits du terroir – Mycorama, Cernier",
       "start": "2027-10-23",
@@ -269,28 +287,10 @@
         "credit": "Visuel publié par Neuchâtel Vins et Terroir"
       },
       "source": "Neuchâtel Vins et Terroir"
-    },
-    {
-      "id": "marche-de-noel-evologia-2",
-      "title": "Marché de Noël Evologia",
-      "start": "2027-11-24",
-      "end": "2027-11-28",
-      "place": "Mycorama Pass. des Cèpes 3, 2053 Cernier",
-      "region": "Neuchâtel",
-      "url": "https://neuchatel-vins-terroir.ch/evenement/marche-de-noel-evologia-2/",
-      "image": {
-        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2025/07/juho-luomala-XNau4plT3Vs-unsplash-1024x576.jpg",
-        "width": 1024,
-        "height": 576,
-        "fit": "cover",
-        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/marche-de-noel-evologia-2/",
-        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
-      },
-      "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-07T17:10:51.142Z",
-  "partial": false,
+  "updatedAt": "2026-12-08T16:52:00.740Z",
+  "partial": true,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
 }
