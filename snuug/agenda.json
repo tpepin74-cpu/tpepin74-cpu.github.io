@@ -164,7 +164,7 @@
     },
     {
       "id": "degustation-publique-de-loeil-de-perdrix",
-      "title": "Dégustation publique de l’Œil-de-Perdrix",
+      "title": "Dégustation publique de l’Œil de Perdrix",
       "start": "2027-06-16",
       "end": "2027-06-16",
       "place": "Jardin Anglais Neuchâtel",
@@ -287,10 +287,28 @@
         "credit": "Visuel publié par Neuchâtel Vins et Terroir"
       },
       "source": "Neuchâtel Vins et Terroir"
+    },
+    {
+      "id": "marche-de-noel-evologia-2",
+      "title": "Marché de Noël Evologia",
+      "start": "2027-11-24",
+      "end": "2027-11-28",
+      "place": "Mycorama Pass. des Cèpes 3, 2053 Cernier",
+      "region": "Neuchâtel",
+      "url": "https://neuchatel-vins-terroir.ch/evenement/marche-de-noel-evologia-2/",
+      "image": {
+        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2025/07/juho-luomala-XNau4plT3Vs-unsplash-1024x576.jpg",
+        "width": 1024,
+        "height": 576,
+        "fit": "cover",
+        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/marche-de-noel-evologia-2/",
+        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
+      },
+      "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-08T16:52:00.740Z",
-  "partial": true,
+  "updatedAt": "2026-12-09T19:04:50.730Z",
+  "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
 }
