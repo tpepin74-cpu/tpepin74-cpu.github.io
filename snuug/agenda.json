@@ -127,6 +127,24 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
+      "id": "festin-neuchatelois-17e-edition",
+      "title": "FESTIN NEUCHÂTELOIS – 17e édition",
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "place": "Dans le canton de Neuchâtel",
+      "region": "Neuchâtel",
+      "url": "https://neuchatel-vins-terroir.ch/evenement/festin-neuchatelois-17e-edition/",
+      "image": {
+        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/12/Capture-decran-2026-12-10-114113.png",
+        "width": 638,
+        "height": 893,
+        "fit": "contain",
+        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/festin-neuchatelois-17e-edition/",
+        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
+      },
+      "source": "Neuchâtel Vins et Terroir"
+    },
+    {
       "id": "caves-ouvertes-neuchateloises-2027",
       "title": "Caves Ouvertes neuchâteloises 2027",
       "start": "2027-04-23",
@@ -307,7 +325,7 @@
       "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-09T19:04:50.730Z",
+  "updatedAt": "2026-12-10T21:00:13.336Z",
   "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
