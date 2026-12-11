@@ -246,11 +246,35 @@ p{margin:.6em 0;max-width:62ch}
 .labelrow{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-top:30px}
 .labelrow img{height:90px;width:auto}
 .eco-s{padding:clamp(70px,9vw,120px) 0}.eco-s h2{color:#111}
-.ty{position:relative;margin-top:40px;border:1px solid var(--line);min-height:520px;background:var(--soft)}
-.ty iframe{position:relative;width:100%;height:560px;border:0;display:block;background:transparent}
-.ty-ph{position:absolute;inset:0;display:grid;place-items:center;margin:0;max-width:none;color:var(--mute);font-weight:600}
-.ty-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.ty-links .btn.white{border:1.5px solid #111}
+.rv{margin-top:40px;display:grid;grid-template-columns:minmax(260px,.8fr) 1.2fr;border:1px solid var(--line)}
+.rv-score{background:var(--g);color:#111;padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.rv-score .k{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.rv-score .n{font-family:var(--d);font-size:clamp(110px,13vw,190px);line-height:.82;letter-spacing:-.01em}
+.rv-score .n small{font-size:.32em;margin-left:6px;opacity:.75}
+.rv-score .s{font-size:clamp(34px,3.4vw,48px);color:#111;display:inline-block;transform:rotate(-4deg);margin-top:14px}
+.rv-score p{margin:0;max-width:none;font-weight:600;font-size:15px}
+.rv-cats{list-style:none;margin:0;padding:clamp(28px,4vw,52px);display:grid;gap:18px;align-content:center;background:#fff}
+.rv-cats li{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:baseline;font-weight:700;font-size:15px}
+.rv-cats b{font-family:var(--d);font-size:30px;font-weight:400;line-height:1}
+.rv-cats i{grid-column:1/-1;height:6px;background:var(--soft);position:relative;overflow:hidden}
+.rv-cats i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:var(--g);transform-origin:left;animation:rvbar 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rvbar{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.rv-cats i::after{animation:none}}
+.rv-plat{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-top:0}
+.rv-plat a{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:6px;padding:26px clamp(20px,2.6vw,34px);color:#111;text-decoration:none;position:relative;transition:background .25s}
+.rv-plat a+a{border-left:1px solid var(--line)}
+.rv-plat a:hover{background:var(--soft)}
+.rv-plat .p{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.rv-plat .v{font-family:var(--d);font-size:clamp(48px,5vw,68px);line-height:.9}
+.rv-plat .v small{font-size:.42em;color:var(--mute)}
+.rv-plat .c{font-weight:600;font-size:14px}
+.rv-plat a::after{content:"→";position:absolute;right:clamp(20px,2.6vw,34px);top:26px;font-size:24px;font-weight:700;transition:transform .25s}
+.rv-plat a:hover::after{transform:translateX(4px);color:var(--g)}
+.rv-note{margin:14px 0 0;max-width:none;font-size:13px;color:var(--mute)}
+.ty{margin-top:24px;border:1px solid var(--line);background:#fff;height:0;overflow:hidden;opacity:0;transition:opacity .4s}
+.ty.on{height:auto;opacity:1}
+.ty iframe{width:100%;height:160px;border:0;display:block}
+@media(max-width:860px){.rv{grid-template-columns:1fr}.rv-plat{grid-template-columns:1fr}.rv-plat a+a{border-left:0;border-top:1px solid var(--line)}}
 /* faq */
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;font-weight:700;font-size:clamp(16px,1.4vw,19px);padding:20px 0;min-height:44px}
@@ -427,10 +451,12 @@ footer>.wrap>.s{font-size:clamp(44px,6vw,84px);display:block;margin:0 0 40px;tra
   <section class="band reviews" id="Bewertungen" style="padding-top:0"><div class="wrap">
     <div class="split reveal">
       <h2>Unsere Gäste<br>sagen es besser</h2>
-      <div class="side"><span class="s" style="font-size:clamp(32px,3.4vw,46px);display:inline-block;transform:rotate(-5deg)">verifizierte Bewertungen</span><p>Was Reisende von ihrem Aufenthalt in Erinnerung behalten, analysiert von TrustYou anhand der Bewertungen auf Buchungsplattformen.</p></div>
+      <div class="side"><span class="s" style="font-size:clamp(32px,3.4vw,46px);display:inline-block;transform:rotate(-5deg)">verifizierte Bewertungen</span><p>Was Reisende von ihrem Aufenthalt in Erinnerung behalten: die Bewertungen auf Booking.com, Google und Tripadvisor.</p></div>
     </div>
-    <div class="ty"><p class="ty-ph">TrustYou-Bewertungen werden geladen… Falls nichts erscheint, finden Sie unsere Bewertungen über die Links unten.</p><iframe title="Gästebewertungen Nyon Hostel (TrustYou)" loading="lazy" src="https://api.trustyou.com/hotels/c9338901-a0b1-41f6-9b0a-c93412472f4a/tops_flops.html?key=d5102e2a-db1d-4ce5-a37d-3f10db89ad57&amp;lang=de&amp;iframe_resizer=true"></iframe></div>
-    <div class="ty-links"><a class="btn" href="https://www.tripadvisor.co.uk/Hotel_Review-g198830-d11236097-Reviews-Nyon_Hostel-Nyon_Nyon_District_Canton_of_Vaud.html" target="_blank" rel="noopener">Tripadvisor-Bewertungen</a><a class="btn white" href="https://www.booking.com/hotel/ch/nyon-hostel-nyon.de.html#tab-reviews" target="_blank" rel="noopener">Booking.com-Bewertungen</a><a class="btn white" href="https://www.google.com/maps/search/?api=1&amp;query=Nyon+Hostel+Chemin+des+Plantaz+47+Nyon" target="_blank" rel="noopener">Google-Bewertungen</a></div>
+    <div class="rv reveal"><div class="rv-score"><span class="k">Booking.com-Bewertung</span><div><div class="n">8,6<small>/10</small></div><span class="s">hervorragend</span></div><p>basierend auf 896 verifizierten Bewertungen</p></div><ul class="rv-cats"><li><span>Personal</span><b>9,3</b><i style="--v:93%"></i></li><li><span>Sauberkeit</span><b>9,1</b><i style="--v:91%"></i></li><li><span>Komfort</span><b>9,0</b><i style="--v:90%"></i></li><li><span>Kostenfreies WLAN</span><b>9,0</b><i style="--v:90%"></i></li><li><span>Ausstattung</span><b>8,9</b><i style="--v:89%"></i></li><li><span>Preis-Leistungs-Verhältnis</span><b>8,9</b><i style="--v:89%"></i></li><li><span>Lage</span><b>8,5</b><i style="--v:85%"></i></li></ul></div>
+    <nav class="rv-plat" aria-label="Bewertungen des Nyon Hostel nach Plattform"><a href="https://www.booking.com/hotel/ch/nyon-hostel-nyon.de.html#tab-reviews" target="_blank" rel="noopener"><span class="p">Booking.com</span><span class="v">8,6<small>/10</small></span><span class="c">896 Bewertungen</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Nyon+Hostel+Chemin+des+Plantaz+47+Nyon" target="_blank" rel="noopener"><span class="p">Google</span><span class="v">4,6<small>/5</small></span><span class="c">559 Bewertungen</span></a><a href="https://www.tripadvisor.co.uk/Hotel_Review-g198830-d11236097-Reviews-Nyon_Hostel-Nyon_Nyon_District_Canton_of_Vaud.html" target="_blank" rel="noopener"><span class="p">Tripadvisor</span><span class="v">4,7<small>/5</small></span><span class="c">94 Bewertungen</span></a></nav>
+    <p class="rv-note">Bewertungen im Dezember 2026 auf den jeweiligen Plattformen erhoben. Kategorien: Booking.com.</p>
+    <div class="ty" id="ty"><iframe title="Gästebewertungen Nyon Hostel (TrustYou)" scrolling="no" src="https://api.trustyou.com/hotels/c9338901-a0b1-41f6-9b0a-c93412472f4a/tops_flops.html?key=d5102e2a-db1d-4ce5-a37d-3f10db89ad57&amp;lang=de&amp;iframe_resizer=true"></iframe></div>
   </div></section>
 
   <section class="eco eco-s" id="eco">
@@ -835,6 +861,13 @@ $('#botBtn').addEventListener('click',openBot);$('#botX').addEventListener('clic
 
 route();onScroll();
 }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.9/iframeResizer.min.js"></script>
+<script>
+/* TrustYou : le widget n'apparaît que s'il renvoie réellement des avis (hauteur > 240 px) */
+(function(){var w=document.getElementById('ty'),f=w&&w.querySelector('iframe');if(!f||!window.iFrameResize)return;
+function chk(h){if(+h>240){w.classList.add('on')}}
+iFrameResize({checkOrigin:false,heightCalculationMethod:'bodyOffset',onInit:function(i){chk(i.offsetHeight)},onResized:function(d){chk(d.height)}},f);})();
 </script>
 </body>
 </html>
