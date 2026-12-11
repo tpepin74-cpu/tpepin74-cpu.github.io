@@ -271,9 +271,6 @@ p{margin:.6em 0;max-width:62ch}
 .rv-plat a::after{content:"→";position:absolute;right:clamp(20px,2.6vw,34px);top:26px;font-size:24px;font-weight:700;transition:transform .25s}
 .rv-plat a:hover::after{transform:translateX(4px);color:var(--g)}
 .rv-note{margin:14px 0 0;max-width:none;font-size:13px;color:var(--mute)}
-.ty{margin-top:24px;border:1px solid var(--line);background:#fff;height:0;overflow:hidden;opacity:0;transition:opacity .4s}
-.ty.on{height:auto;opacity:1}
-.ty iframe{width:100%;height:160px;border:0;display:block}
 @media(max-width:860px){.rv{grid-template-columns:1fr}.rv-plat{grid-template-columns:1fr}.rv-plat a+a{border-left:0;border-top:1px solid var(--line)}}
 /* faq */
 .faq details{border-bottom:1px solid var(--line)}
@@ -456,7 +453,6 @@ footer>.wrap>.s{font-size:clamp(44px,6vw,84px);display:block;margin:0 0 40px;tra
     <div class="rv reveal"><div class="rv-score"><span class="k">Booking.com rating</span><div><div class="n">8.6<small>/10</small></div><span class="s">superb</span></div><p>based on 896 verified reviews</p></div><ul class="rv-cats"><li><span>Staff</span><b>9.3</b><i style="--v:93%"></i></li><li><span>Cleanliness</span><b>9.1</b><i style="--v:91%"></i></li><li><span>Comfort</span><b>9.0</b><i style="--v:90%"></i></li><li><span>Free Wi‑Fi</span><b>9.0</b><i style="--v:90%"></i></li><li><span>Facilities</span><b>8.9</b><i style="--v:89%"></i></li><li><span>Value for money</span><b>8.9</b><i style="--v:89%"></i></li><li><span>Location</span><b>8.5</b><i style="--v:85%"></i></li></ul></div>
     <nav class="rv-plat" aria-label="Nyon Hostel ratings by platform"><a href="https://www.booking.com/hotel/ch/nyon-hostel-nyon.en-gb.html#tab-reviews" target="_blank" rel="noopener"><span class="p">Booking.com</span><span class="v">8.6<small>/10</small></span><span class="c">896 reviews</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Nyon+Hostel+Chemin+des+Plantaz+47+Nyon" target="_blank" rel="noopener"><span class="p">Google</span><span class="v">4.6<small>/5</small></span><span class="c">559 reviews</span></a><a href="https://www.tripadvisor.co.uk/Hotel_Review-g198830-d11236097-Reviews-Nyon_Hostel-Nyon_Nyon_District_Canton_of_Vaud.html" target="_blank" rel="noopener"><span class="p">Tripadvisor</span><span class="v">4.7<small>/5</small></span><span class="c">94 reviews</span></a></nav>
     <p class="rv-note">Ratings taken from each platform in December 2026. Category breakdown: Booking.com.</p>
-    <div class="ty" id="ty"><iframe title="Nyon Hostel guest reviews (TrustYou)" scrolling="no" src="https://api.trustyou.com/hotels/c9338901-a0b1-41f6-9b0a-c93412472f4a/tops_flops.html?key=d5102e2a-db1d-4ce5-a37d-3f10db89ad57&amp;lang=en&amp;iframe_resizer=true"></iframe></div>
   </div></section>
 
   <section class="eco eco-s" id="eco">
@@ -861,13 +857,6 @@ $('#botBtn').addEventListener('click',openBot);$('#botX').addEventListener('clic
 
 route();onScroll();
 }
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.9/iframeResizer.min.js"></script>
-<script>
-/* TrustYou : le widget n'apparaît que s'il renvoie réellement des avis (hauteur > 240 px) */
-(function(){var w=document.getElementById('ty'),f=w&&w.querySelector('iframe');if(!f||!window.iFrameResize)return;
-function chk(h){if(+h>240){w.classList.add('on')}}
-iFrameResize({checkOrigin:false,heightCalculationMethod:'bodyOffset',onInit:function(i){chk(i.offsetHeight)},onResized:function(d){chk(d.height)}},f);})();
 </script>
 </body>
 </html>
