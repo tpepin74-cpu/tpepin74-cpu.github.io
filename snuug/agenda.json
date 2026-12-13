@@ -37,78 +37,6 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
-      "id": "degustation-de-fin-dannee",
-      "title": "Dégustation de fin d’année Vouga vins",
-      "start": "2026-12-04",
-      "end": "2026-12-12",
-      "place": "Cortaillod Rue des Courtils 31",
-      "region": "Neuchâtel",
-      "url": "https://neuchatel-vins-terroir.ch/evenement/degustation-de-fin-dannee/",
-      "image": {
-        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/11/Caves-Ouvertes-Duo-1024x994.png",
-        "width": 1024,
-        "height": 994,
-        "fit": "contain",
-        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/degustation-de-fin-dannee/",
-        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
-      },
-      "source": "Neuchâtel Vins et Terroir"
-    },
-    {
-      "id": "le-vin-autrement",
-      "title": "Le vin autrement…",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "place": "D I M I T R I E N G E L V I N S Rue Daniel-Dardel 17 - CH - 2072 Saint-Blaise",
-      "region": "Neuchâtel",
-      "url": "https://neuchatel-vins-terroir.ch/evenement/le-vin-autrement/",
-      "image": {
-        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/11/Capture-decran-2026-11-17-091412.png",
-        "width": 321,
-        "height": 227,
-        "fit": "contain",
-        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/le-vin-autrement/",
-        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
-      },
-      "source": "Neuchâtel Vins et Terroir"
-    },
-    {
-      "id": "caves-ouvertes-mauler",
-      "title": "Caves ouvertes Mauler",
-      "start": "2026-12-11",
-      "end": "2026-12-12",
-      "place": "Caves Mauler, Le Prieuré St-Pierre, 2112 Môtiers Rue Centrale 7",
-      "region": "Neuchâtel",
-      "url": "https://neuchatel-vins-terroir.ch/evenement/caves-ouvertes-mauler/",
-      "image": {
-        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/10/Caves-ouvertes-A5-FR-730x1024.jpg",
-        "width": 730,
-        "height": 1024,
-        "fit": "contain",
-        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/caves-ouvertes-mauler/",
-        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
-      },
-      "source": "Neuchâtel Vins et Terroir"
-    },
-    {
-      "id": "journee-mondiale-du-chasselas-au-chateau",
-      "title": "Journée mondiale du Chasselas au Château",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "place": "Château de Boudry 2017 Boudry Suisse",
-      "region": "Neuchâtel",
-      "url": "https://neuchatel-vins-terroir.ch/evenement/journee-mondiale-du-chasselas-au-chateau/",
-      "image": {
-        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/12/pppppepp.png",
-        "width": 385,
-        "height": 500,
-        "fit": "contain",
-        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/journee-mondiale-du-chasselas-au-chateau/",
-        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
-      },
-      "source": "Neuchâtel Vins et Terroir"
-    },
-    {
       "id": "degustation-e%cc%97%ea%93%a4%ea%93%95%ea%93%b6i%e1%96%b5-non",
       "title": "Dégustation Ǝ̗ꓤꓕꓶIᖵ NON",
       "start": "2027-01-20",
@@ -325,7 +253,7 @@
       "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-12T20:52:35.956Z",
+  "updatedAt": "2026-12-13T20:02:13.129Z",
   "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
