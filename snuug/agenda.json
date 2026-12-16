@@ -73,6 +73,24 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
+      "id": "le-festin-neuchatelois-prend-le-train",
+      "title": "Le festin neuchâtelois prend le train",
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "place": "Neuchâtel Gare de Neuchâtel",
+      "region": "Neuchâtel",
+      "url": "https://neuchatel-vins-terroir.ch/evenement/le-festin-neuchatelois-prend-le-train/",
+      "image": {
+        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/12/1530542-1024x576.jpg",
+        "width": 1024,
+        "height": 576,
+        "fit": "cover",
+        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/le-festin-neuchatelois-prend-le-train/",
+        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
+      },
+      "source": "Neuchâtel Vins et Terroir"
+    },
+    {
       "id": "caves-ouvertes-neuchateloises-2027",
       "title": "Caves Ouvertes neuchâteloises 2027",
       "start": "2027-04-23",
@@ -253,7 +271,7 @@
       "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-16T01:20:42.378Z",
+  "updatedAt": "2026-12-16T16:05:19.694Z",
   "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
