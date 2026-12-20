@@ -19,24 +19,6 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
-      "id": "le-marche-de-neuchatel",
-      "title": "Marché de Neuchâtel",
-      "start": "2026-05-02",
-      "end": "2026-12-19",
-      "place": "Neuchâtel",
-      "region": "Neuchâtel",
-      "url": "https://neuchatel-vins-terroir.ch/evenement/le-marche-de-neuchatel/",
-      "image": {
-        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2025/07/Marche-de-Neuchatel-une-journee-au-marche-en-ete-2023-43-8fbfd9a1-1024x637.webp",
-        "width": 1024,
-        "height": 637,
-        "fit": "cover",
-        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/le-marche-de-neuchatel/",
-        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
-      },
-      "source": "Neuchâtel Vins et Terroir"
-    },
-    {
       "id": "degustation-e%cc%97%ea%93%a4%ea%93%95%ea%93%b6i%e1%96%b5-non",
       "title": "Dégustation Ǝ̗ꓤꓕꓶIᖵ NON",
       "start": "2027-01-20",
@@ -271,7 +253,7 @@
       "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-18T11:27:40.660Z",
+  "updatedAt": "2026-12-20T10:56:14.947Z",
   "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
