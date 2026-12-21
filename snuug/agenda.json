@@ -145,6 +145,24 @@
       "source": "Neuchâtel Vins et Terroir"
     },
     {
+      "id": "fete-la-terre-2",
+      "title": "Fête la Terre",
+      "start": "2027-08-21",
+      "end": "2027-08-22",
+      "place": "Evologia 2053 Cernier",
+      "region": "Neuchâtel",
+      "url": "https://neuchatel-vins-terroir.ch/evenement/fete-la-terre-2/",
+      "image": {
+        "url": "https://neuchatel-vins-terroir.ch/wp-content/uploads/2026/12/Capture-decran-2026-12-21-091443.png",
+        "width": 909,
+        "height": 602,
+        "fit": "contain",
+        "sourceUrl": "https://neuchatel-vins-terroir.ch/evenement/fete-la-terre-2/",
+        "credit": "Visuel publié par Neuchâtel Vins et Terroir"
+      },
+      "source": "Neuchâtel Vins et Terroir"
+    },
+    {
       "id": "fete-la-terre",
       "title": "Fête la Terre",
       "start": "2027-08-21",
@@ -253,7 +271,7 @@
       "source": "Neuchâtel Vins et Terroir"
     }
   ],
-  "updatedAt": "2026-12-20T10:56:14.947Z",
+  "updatedAt": "2026-12-21T13:08:51.975Z",
   "partial": false,
   "source": "https://neuchatel-vins-terroir.ch/evenement/",
   "stale": false
